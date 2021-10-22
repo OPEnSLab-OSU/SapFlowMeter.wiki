@@ -1,5 +1,5 @@
 # Sap Flow Meter | [Updates](https://github.com/OPEnSLab-OSU/SapFlowMeter/wiki/update) | [Github](https://github.com/OPEnSLab-OSU/SapFlowMeter)
-Project Leads: Marshal Horn
+Project Leads: Ryan Christensen
 
 ## Overview
 
